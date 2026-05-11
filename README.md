@@ -1,5 +1,11 @@
 # AutoSchemaKG: A Knowledge Graph Construction Framework with Schema Generation and Knowledge Graph Completion
 
+## 项目简介（中文）
+
+AutoSchemaKG 是一个无需预定义 Schema 的全自动知识图谱构建框架，通过 LLM 从非结构化文本提取三元组并归纳概念层次，支持基于知识图谱的检索增强生成（RAG）。
+
+---
+
 This repository contains the implementation of AutoSchemaKG, a novel framework for automatic knowledge graph construction that combines schema generation via conceptualization. The framework is designed to address the challenges of constructing high-quality knowledge graphs from unstructured text.
 
 Homepage and Documentation: https://hkust-knowcomp.github.io/AutoSchemaKG/
